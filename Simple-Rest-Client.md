@@ -34,7 +34,17 @@ Open the example web.xml under src/webapp/WEB-INF.  In addition to the existing 
     </security-role>
 
 ###Copy the keycloak.json
-Locate the keycloak.json file we downloaded earlier.  Place it in the WEB-INF folder for the project.  
+Locate the keycloak.json file we downloaded earlier.  Place it in the WEB-INF folder for the project.  It should be similar to the following.  Notice that the resource specified is the specific client we setup.  This json file should not be shared with other clients unless they will share all roles and logins.  
+
+    {
+      "realm": "techtalk",
+      "realm-public-key": "MIIBIj.....rRNJ4QIDAQAB",
+      "auth-server-url": "http://localhost:8080/auth",
+      "ssl-required": "external",
+      "resource": "helloworld",
+      "public-client": true,
+      "use-resource-role-mappings": true
+    }
 
 ###Build and Deploy
 Build the project with the maven install directive either through eclipse or on the command line.  This will generate the jboss-helloworld-rs.war file.  Deploy this on your client JBoss server at $JBOSS_HOME2/standalone/deployments/
