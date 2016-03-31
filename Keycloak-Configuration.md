@@ -27,3 +27,18 @@ Click on the Roles tab.  By default, the realm will use the roles from the maste
 
 Click on the Installation tab.  Here, Keycloak will generate the needed configuration to register a client.  Keycloak will create the registration code necessary for adding a subsystem to a JBoss standalone.xml or a keycloak.json file to be placed in a protected war.  We will be using the specific war protection, so choose the Keycloak OICD JSON option and press download.  
 
+####User Self Register
+Open your your browser to http://localhost:8080/auth/realms/techtalk/account.  Click to Register a new user.  Register the user xml1.  This will take you straight to the account page.  Here, the user can do operations such as change their name, change their username if enabled, change passwords, or setup two factor authentication through an OTP Authenticator.
+
+Click on Sessions.  Here, the user can see all everywhere they are logged in, including any tokens allowed for mobile platforms.  They can even choose to logout all current sessions.
+
+Click on Applications.  Here, the user can see all clients for which they have access.  This user was given access to the Account and helloworld clients by default.  
+
+####Editing Users
+Return to the admin console.  In the main menu, under the manage group click on Users.  Click View All Users.  We can now see our new xml1 user.  Click on the username to view the user information.  Click on the Role Mappings tab for the xml1 user.  We can see a Client Roles dropdown with all of the clients for the Realm.  Choose the helloworld client.  We can see that the available roles are xmluser and jsonuser.   Add the xmluser role for our xml1 user.
+
+####Registering Users
+Under the Mange section, click on the Users option again.  This time, click the Add User button.  Create a json1 user.  As with the xml1 user, add a Role Mapping for jsonuser to the json1 user.  
+
+
+Next, we will create and secure our application.
