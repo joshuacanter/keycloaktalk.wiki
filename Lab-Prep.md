@@ -2,7 +2,7 @@
 
 This lab assumes that the user has installed the JDK as well as maven 3.x.
 
-Download JBoss EAP 7.0 Beta:
+Download JBoss EAP 7.0 Beta and JBoss Developer Studio:
 https://access.redhat.com
 
 Download Keycloak overlay 1.9.1:
