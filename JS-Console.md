@@ -9,7 +9,7 @@ Login to the administration console and create a new client.  The Client ID shou
 
 Next, click on your Installations tab and grab the keycloak.json.  
 
-#Update keycloak.json, Build, and Deploy
+###Update keycloak.json, Build, and Deploy
 This project creates a landing page with which to demonstrate some of the Keycloak api functions with the javascript adapter.  As such, the only modification needed is to update the keycloak.json.  After deployment, visit http://localhost:8181/js-console/
 
 Use the various buttons to look at the available 
