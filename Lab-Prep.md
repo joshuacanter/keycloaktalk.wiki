@@ -1,4 +1,4 @@
-# Required software
+## Required software
 
 This lab assumes that the user has installed the JDK as well as maven 3.x.
 
