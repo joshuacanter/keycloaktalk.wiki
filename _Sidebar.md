@@ -5,3 +5,4 @@
 [[Keycloak Adapter]]  
 [[Simple Rest Client]]  
 [[JS Console]]  
+[[User Logins]]
