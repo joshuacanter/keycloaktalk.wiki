@@ -7,6 +7,7 @@ Download JBoss EAP 7.0 Beta: https://access.redhat.com/jbossnetwork/restricted/l
 Download JBoss Developer Studio: https://access.redhat.com/jbossnetwork/restricted/listSoftware.html?product=jbossdeveloperstudio&downloadType=distributions
 
 Download Keycloak standalone 1.9.1: http://www.redhat.com/j/elqNow/elqRedir.htm?ref=http://downloads.jboss.org/keycloak/1.9.1.Final/keycloak-1.9.1.Final.zip
+
 Download Keycloak overlay 1.9.1:
 http://downloads.jboss.org/keycloak/1.9.1.Final/keycloak-overlay-1.9.1.Final.zip
 
