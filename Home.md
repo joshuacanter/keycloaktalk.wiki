@@ -1,4 +1,4 @@
-Lab Steps:
+Welcome to the Red Hat Consulting tech talk for the Richmond office, April 2016.  
 
 [[Lab Prep]]  
 [[Keycloak Server]]  
@@ -8,3 +8,4 @@ Lab Steps:
 [[Simple Rest Client]]  
 [[JS Console]]  
 [[User Logins]]
+[[Importing and Exporting Configurations]]
