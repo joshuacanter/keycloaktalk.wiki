@@ -21,7 +21,7 @@ Return the to Clients tab.  Click Create in the upper right corner.
 
 For now, simply fill in Client ID.  We will be naming this client helloworld.  Press save. 
 
-We now see the settings page for our helloworld client.  We are creating this client to protect a rest endpoint we will create.  Add the Valid Redirect URI as http://localhost:8181/jboss-helloworld-rs/.  
+We now see the settings page for our helloworld client.  We are creating this client to protect a rest endpoint we will create.  Add the Valid Redirect URI as http://localhost:8181/jboss-helloworld-rs/*.  
 
 Click on the Roles tab.  By default, the realm will use the roles from the master realm as well as any custom defined realms.  Create roles with the names xmluser and jsonuser.  
 
