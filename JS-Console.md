@@ -1,4 +1,4 @@
-The Keycloak team provides many implementation examples as a seperate download.  In this section, we will use a modified version of their js-console example to view information about the tokens Keycloak provides.
+The Keycloak team provides many implementation examples as a seperate download.  In this section, we will use a modified version of their js-console example to view information about the tokens Keycloak provides. For this, step, download the keycloak-example file at http://downloads.jboss.org/keycloak/1.9.1.Final/keycloak-examples-1.9.1.Final.zip.  
 
 ###Setup a New Client
 Login to the administration console and create a new client.  The Client ID should be js-console.  Use the following for the client fields.
@@ -10,7 +10,7 @@ Login to the administration console and create a new client.  The Client ID shou
 Next, click on your Installations tab and grab the keycloak.json.  
 
 ###Update keycloak.json, Build, and Deploy
-This project creates a landing page with which to demonstrate some of the Keycloak api functions with the javascript adapter.  As such, the only modification needed is to update the keycloak.json.  After deployment, visit http://localhost:8181/js-console/
+This project creates a landing page with which to demonstrate some of the Keycloak api functions with the javascript adapter.  As such, the only modification needed is to update the keycloak.json.  This uses the js-console project in the examples folder.  Update the keycloak.json file in this project, then build and deploy it.  After deployment, visit http://localhost:8181/js-console/
 
 Use the various buttons to look at the available token and user data.
 
