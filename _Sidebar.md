@@ -5,5 +5,5 @@
 [[Keycloak Adapter]]  
 [[Simple Rest Client]]  
 [[JS Console]]  
-[[User Logins]] 
+[[User Logins]]  
 [[Importing and Exporting Configurations]] 
