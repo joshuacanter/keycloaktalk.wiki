@@ -9,5 +9,5 @@ This talk will go over basic SSO concepts, basic setup for Keycloak, and a few O
 [[Keycloak Adapter]]  
 [[Simple Rest Client]]  
 [[JS Console]]  
-[[User Logins]]
+[[User Logins]]  
 [[Importing and Exporting Configurations]]
